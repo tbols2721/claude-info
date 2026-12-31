@@ -477,6 +477,31 @@ def test_build_end_to_end(site, isolated):
 
 
 @needs_tools
+def test_open_recorded_redirect_after_build(site, isolated, monkeypatch):
+    from claude_info import cli
+
+    redirects = json.loads(isolated.redirects.read_text())
+    base = "https://code.claude.com/docs/en/"
+    redirects.update({
+        base + "gone": None,
+        base + "unmirrored": base + "missing",
+        base + "hooks": base + "settings",  # a live URL still wins
+    })
+    isolated.redirects.write_text(json.dumps(redirects))
+    assert all(build.build(log=lambda *a: None).values())
+    urls = json.loads((isolated.build / "nodes.json").read_text())["_urls"]
+    assert urls[base + "old-name"] == ["claude-code", "Settings"]
+    assert urls[base + "hooks"] == ["claude-code", "Hooks reference"]
+    assert base + "gone" not in urls
+    assert base + "unmirrored" not in urls
+
+    calls = []
+    monkeypatch.setattr(cli.os, "execvp", lambda *args: calls.append(args))
+    cli.main(["open", base + "old-name"])
+    assert calls == [("info", ["info", "(claude-code)Settings"])]
+
+
+@needs_tools
 def test_build_selected_source_still_links_everywhere(site, isolated):
     results = build.build(["platform"], log=lambda *a: None)
     assert results == {"claude-platform": True, "claude-api": True}
