@@ -809,7 +809,7 @@ def build(source_ids: list[str] | None = None, log=print) -> dict[str, bool]:
         log(f"{name}: {len(list(tree_pages(root)))} pages, {len(warnings)} conversion warnings, "
             f"{n_mi} makeinfo messages{'' if code == 0 else ' (FAILED, see build/' + name + '.makeinfo.txt)'}")
         results[name] = code == 0
-    write_node_map(docs, aliases)
+    write_node_map(docs, aliases, links)
     unresolved = sorted(links.unresolved.items(), key=lambda kv: -kv[1])
     (BUILD / "unresolved-links.txt").write_text("".join(f"{n}\t{u}\n" for u, n in unresolved))
     misses = sorted(links.fragment_misses.items(), key=lambda kv: -kv[1])
@@ -828,7 +828,7 @@ def sync_stamp(source: Source) -> str:
         return "on " + datetime.now(timezone.utc).strftime("%Y-%m-%d") + " (build date; no sync record)"
 
 
-def write_node_map(docs: list[PageDoc], aliases: dict[str, PageDoc]) -> None:
+def write_node_map(docs: list[PageDoc], aliases: dict[str, PageDoc], links: LinkMap) -> None:
     """build/nodes.json: mirror path and URL -> (manual, node), for search/open."""
     data: dict = {}
     urls: dict = {}
@@ -837,6 +837,11 @@ def write_node_map(docs: list[PageDoc], aliases: dict[str, PageDoc]) -> None:
         urls[d.url] = [d.manual.name, d.node]
     for url, d in aliases.items():
         urls[url] = [d.manual.name, d.node]
+    # Use the same redirect resolver as links inside the manual. Do not
+    # advertise dead or unmirrored destinations, or override a live page.
+    for url in links.redirects:
+        if (d := links.find(url)) is not None:
+            urls.setdefault(url, [d.manual.name, d.node])
     for path, d in ALIAS_PATHS.items():
         data[path] = [d.manual.name, d.node]
     data["_urls"] = urls
