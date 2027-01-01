@@ -1,0 +1,218 @@
+[
+  {
+    "path": "mirror/api-cli/pages/beta.md",
+    "rule": "generic-api-key",
+    "line_sha256": "81bd9bf769cb80c36f9814a0d99e4f66448090dff836ea17e3293d1cd7f79517",
+    "max_count": 2
+  },
+  {
+    "path": "mirror/api-cli/pages/beta/messages.md",
+    "rule": "generic-api-key",
+    "line_sha256": "81bd9bf769cb80c36f9814a0d99e4f66448090dff836ea17e3293d1cd7f79517",
+    "max_count": 2
+  },
+  {
+    "path": "mirror/api-cli/pages/beta/messages/create.md",
+    "rule": "generic-api-key",
+    "line_sha256": "81bd9bf769cb80c36f9814a0d99e4f66448090dff836ea17e3293d1cd7f79517",
+    "max_count": 2
+  },
+  {
+    "path": "mirror/api-cli/pages/beta/organization/mcp_tunnels.md",
+    "rule": "generic-api-key",
+    "line_sha256": "3a740bd5d9e7004d462b09466b050ff1275e4745a91917408172a030a17339ad",
+    "max_count": 2
+  },
+  {
+    "path": "mirror/api-cli/pages/beta/organization/mcp_tunnels/reveal_token.md",
+    "rule": "generic-api-key",
+    "line_sha256": "3a740bd5d9e7004d462b09466b050ff1275e4745a91917408172a030a17339ad",
+    "max_count": 1
+  },
+  {
+    "path": "mirror/api-cli/pages/beta/organization/mcp_tunnels/rotate_token.md",
+    "rule": "generic-api-key",
+    "line_sha256": "3a740bd5d9e7004d462b09466b050ff1275e4745a91917408172a030a17339ad",
+    "max_count": 1
+  },
+  {
+    "path": "mirror/api-python/pages/beta.md",
+    "rule": "generic-api-key",
+    "line_sha256": "81bd9bf769cb80c36f9814a0d99e4f66448090dff836ea17e3293d1cd7f79517",
+    "max_count": 2
+  },
+  {
+    "path": "mirror/api-python/pages/beta/messages.md",
+    "rule": "generic-api-key",
+    "line_sha256": "81bd9bf769cb80c36f9814a0d99e4f66448090dff836ea17e3293d1cd7f79517",
+    "max_count": 2
+  },
+  {
+    "path": "mirror/api-python/pages/beta/messages/create.md",
+    "rule": "generic-api-key",
+    "line_sha256": "81bd9bf769cb80c36f9814a0d99e4f66448090dff836ea17e3293d1cd7f79517",
+    "max_count": 2
+  },
+  {
+    "path": "mirror/api-python/pages/beta/organization/mcp_tunnels.md",
+    "rule": "generic-api-key",
+    "line_sha256": "3a740bd5d9e7004d462b09466b050ff1275e4745a91917408172a030a17339ad",
+    "max_count": 2
+  },
+  {
+    "path": "mirror/api-python/pages/beta/organization/mcp_tunnels/reveal_token.md",
+    "rule": "generic-api-key",
+    "line_sha256": "3a740bd5d9e7004d462b09466b050ff1275e4745a91917408172a030a17339ad",
+    "max_count": 1
+  },
+  {
+    "path": "mirror/api-python/pages/beta/organization/mcp_tunnels/rotate_token.md",
+    "rule": "generic-api-key",
+    "line_sha256": "3a740bd5d9e7004d462b09466b050ff1275e4745a91917408172a030a17339ad",
+    "max_count": 1
+  },
+  {
+    "path": "mirror/claude-code/pages/routines.md",
+    "rule": "curl-auth-header",
+    "line_sha256": "83c862dde69e061d9cb261d5230e36940361e885f4e9f895992d25afea369ee6",
+    "max_count": 1
+  },
+  {
+    "path": "mirror/mcp/pages/docs/2024-11-05/tutorials/security/authorization.md",
+    "rule": "generic-api-key",
+    "line_sha256": "bb5aae4d47f1500a2661a0b023ad5de4139d1708347acf20af269a26b700b420",
+    "max_count": 1
+  },
+  {
+    "path": "mirror/mcp/pages/docs/2024-11-05/tutorials/security/authorization.md",
+    "rule": "generic-api-key",
+    "line_sha256": "d5230b387e94aaced60f353c6660ed2102041c79aa99fa4ae9b84cdf8050451d",
+    "max_count": 1
+  },
+  {
+    "path": "mirror/mcp/pages/docs/2024-11-05/tutorials/security/authorization.md",
+    "rule": "jwt",
+    "line_sha256": "c56050eb492c809935f555ea2d60076d8942854814563f6e010a38c9038bed3b",
+    "max_count": 1
+  },
+  {
+    "path": "mirror/mcp/pages/docs/2025-03-26/tutorials/security/authorization.md",
+    "rule": "generic-api-key",
+    "line_sha256": "bb5aae4d47f1500a2661a0b023ad5de4139d1708347acf20af269a26b700b420",
+    "max_count": 1
+  },
+  {
+    "path": "mirror/mcp/pages/docs/2025-03-26/tutorials/security/authorization.md",
+    "rule": "generic-api-key",
+    "line_sha256": "d5230b387e94aaced60f353c6660ed2102041c79aa99fa4ae9b84cdf8050451d",
+    "max_count": 1
+  },
+  {
+    "path": "mirror/mcp/pages/docs/2025-03-26/tutorials/security/authorization.md",
+    "rule": "jwt",
+    "line_sha256": "c56050eb492c809935f555ea2d60076d8942854814563f6e010a38c9038bed3b",
+    "max_count": 1
+  },
+  {
+    "path": "mirror/mcp/pages/docs/2025-06-18/tutorials/security/authorization.md",
+    "rule": "generic-api-key",
+    "line_sha256": "bb5aae4d47f1500a2661a0b023ad5de4139d1708347acf20af269a26b700b420",
+    "max_count": 1
+  },
+  {
+    "path": "mirror/mcp/pages/docs/2025-06-18/tutorials/security/authorization.md",
+    "rule": "generic-api-key",
+    "line_sha256": "d5230b387e94aaced60f353c6660ed2102041c79aa99fa4ae9b84cdf8050451d",
+    "max_count": 1
+  },
+  {
+    "path": "mirror/mcp/pages/docs/2025-06-18/tutorials/security/authorization.md",
+    "rule": "jwt",
+    "line_sha256": "c56050eb492c809935f555ea2d60076d8942854814563f6e010a38c9038bed3b",
+    "max_count": 1
+  },
+  {
+    "path": "mirror/mcp/pages/docs/2025-11-25/tutorials/security/authorization.md",
+    "rule": "generic-api-key",
+    "line_sha256": "bb5aae4d47f1500a2661a0b023ad5de4139d1708347acf20af269a26b700b420",
+    "max_count": 1
+  },
+  {
+    "path": "mirror/mcp/pages/docs/2025-11-25/tutorials/security/authorization.md",
+    "rule": "generic-api-key",
+    "line_sha256": "d5230b387e94aaced60f353c6660ed2102041c79aa99fa4ae9b84cdf8050451d",
+    "max_count": 1
+  },
+  {
+    "path": "mirror/mcp/pages/docs/2025-11-25/tutorials/security/authorization.md",
+    "rule": "jwt",
+    "line_sha256": "c56050eb492c809935f555ea2d60076d8942854814563f6e010a38c9038bed3b",
+    "max_count": 1
+  },
+  {
+    "path": "mirror/mcp/pages/docs/2026-07-28/tutorials/security/authorization.md",
+    "rule": "generic-api-key",
+    "line_sha256": "d5230b387e94aaced60f353c6660ed2102041c79aa99fa4ae9b84cdf8050451d",
+    "max_count": 1
+  },
+  {
+    "path": "mirror/mcp/pages/docs/draft/tutorials/security/authorization.md",
+    "rule": "generic-api-key",
+    "line_sha256": "d5230b387e94aaced60f353c6660ed2102041c79aa99fa4ae9b84cdf8050451d",
+    "max_count": 1
+  },
+  {
+    "path": "mirror/platform/pages/api/beta.md",
+    "rule": "generic-api-key",
+    "line_sha256": "3a740bd5d9e7004d462b09466b050ff1275e4745a91917408172a030a17339ad",
+    "max_count": 2
+  },
+  {
+    "path": "mirror/platform/pages/api/beta.md",
+    "rule": "generic-api-key",
+    "line_sha256": "81bd9bf769cb80c36f9814a0d99e4f66448090dff836ea17e3293d1cd7f79517",
+    "max_count": 2
+  },
+  {
+    "path": "mirror/platform/pages/api/beta/messages.md",
+    "rule": "generic-api-key",
+    "line_sha256": "81bd9bf769cb80c36f9814a0d99e4f66448090dff836ea17e3293d1cd7f79517",
+    "max_count": 2
+  },
+  {
+    "path": "mirror/platform/pages/api/beta/messages/create.md",
+    "rule": "generic-api-key",
+    "line_sha256": "81bd9bf769cb80c36f9814a0d99e4f66448090dff836ea17e3293d1cd7f79517",
+    "max_count": 2
+  },
+  {
+    "path": "mirror/platform/pages/api/beta/organization.md",
+    "rule": "generic-api-key",
+    "line_sha256": "3a740bd5d9e7004d462b09466b050ff1275e4745a91917408172a030a17339ad",
+    "max_count": 2
+  },
+  {
+    "path": "mirror/platform/pages/api/beta/organization/mcp_tunnels.md",
+    "rule": "generic-api-key",
+    "line_sha256": "3a740bd5d9e7004d462b09466b050ff1275e4745a91917408172a030a17339ad",
+    "max_count": 2
+  },
+  {
+    "path": "mirror/platform/pages/api/beta/organization/mcp_tunnels/reveal_token.md",
+    "rule": "generic-api-key",
+    "line_sha256": "3a740bd5d9e7004d462b09466b050ff1275e4745a91917408172a030a17339ad",
+    "max_count": 1
+  },
+  {
+    "path": "mirror/platform/pages/api/beta/organization/mcp_tunnels/rotate_token.md",
+    "rule": "generic-api-key",
+    "line_sha256": "3a740bd5d9e7004d462b09466b050ff1275e4745a91917408172a030a17339ad",
+    "max_count": 1
+  },
+  {
+    "path": "mirror/platform/pages/build-with-claude/claude-in-microsoft-foundry.md",
+    "rule": "curl-auth-header",
+    "line_sha256": "3e1531b55e7e613e3ec6939ad59b7d0654ddf9cd2c8f6bd5f39949a71ac1385c",
+    "max_count": 1
+  }
+]
