@@ -2762,7 +2762,10 @@ def _render_gantt(gt: _Gantt, width: int) -> tuple[str, str]:
 # it finds label text with plain regular expressions so that a parser bug that
 # drops something shows up as a missing label.
 
-_X_ARROW = re.compile(r"<<-->>|<<->>|-->>|->>|--x|-x|--\)|-\)|-->|->")
+# These are literal Mermaid arrow tokens, not an HTML tag filter.
+_X_ARROW = re.compile("|".join(map(re.escape, (
+    "<<-->>", "<<->>", "-->>", "->>", "--x", "-x", "--)", "-)", "-->", "->",
+))))
 _X_SHAPE = re.compile(
     r"(?P<id>[\w$][\w.$-]*?)(?::::[\w-]+)?"
     r"(?P<open>\(\(\(|\(\[|\[\[|\[\(|\(\(|\{\{|\[/|\[\\|\[|\(|\{|(?<![-=.])>)"

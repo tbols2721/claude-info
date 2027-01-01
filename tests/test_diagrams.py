@@ -948,3 +948,10 @@ def test_state_note_on_composite():
     src = "stateDiagram-v2\n[*] --> A\nstate X {\n  A --> B\n}\nnote right of X\n  about X\nend note\n"
     r = ok(src)
     assert r.method == "state-list" and "Note (right): about X" in r.text
+
+
+def test_literal_mermaid_arrow_tokens():
+    from claude_info.diagrams import _X_ARROW
+    for token in ("<<-->>", "<<->>", "-->>", "->>", "--x", "-x", "--)", "-)", "-->", "->"):
+        assert _X_ARROW.fullmatch(token)
+    assert not _X_ARROW.fullmatch("<script>")

@@ -158,3 +158,7 @@ To remove the user installation, remove the timer, delete the installed manuals
 named above, and remove their entries with `install-info --delete`. Keep unrelated
 manuals and the shared Info directory. Removing the checkout alone does not
 remove installed manuals or scheduled user units.
+
+## CI security checks
+
+Pull requests and pushes run a checksum-verified, redacted Gitleaks scan of the tracked snapshot (not Git history), and CodeQL with a fail-closed high-severity/error gate. Third-party Actions are pinned to commit SHAs. The locked Python dependency groups are audited with uv; the mirror retains existing public documentation examples by exact rule/path/line digest and count only. New matches fail. No provider requests are made by tests.
