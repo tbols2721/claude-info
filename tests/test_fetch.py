@@ -326,6 +326,7 @@ def test_looks_like_html(text, html):
 def test_atomic_write_leaves_no_temp_on_failure(tmp_path, monkeypatch):
     target = tmp_path / "d" / "f.txt"
     fetch.atomic_write(target, b"old")
+    assert (target.stat().st_mode & 0o777) == 0o600
 
     def boom(src, dst):
         raise OSError("disk full")

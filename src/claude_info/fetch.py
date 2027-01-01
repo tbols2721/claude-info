@@ -153,7 +153,7 @@ def atomic_write(path: Path, data: bytes) -> None:
     try:
         with os.fdopen(fd, "wb") as f:
             f.write(data)
-        os.chmod(tmp, 0o644)  # mkstemp creates 0600
+        # Keep mkstemp's owner-only permissions for mirrors and local state.
         os.replace(tmp, path)
     except BaseException:
         Path(tmp).unlink(missing_ok=True)
